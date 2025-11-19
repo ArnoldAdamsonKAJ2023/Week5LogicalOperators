@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Week5AndOrLogicalOperators", "Week5AndOrLogicalOperators\Week5AndOrLogicalOperators.csproj", "{42424C31-25B8-4146-B5AC-CBA79ABA1F32}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AndOperatorWithRanges", "AndOperatorWithRanges\AndOperatorWithRanges.csproj", "{961B79BA-9A3D-47C8-B9FB-9AE92E765AA1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{42424C31-25B8-4146-B5AC-CBA79ABA1F32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42424C31-25B8-4146-B5AC-CBA79ABA1F32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42424C31-25B8-4146-B5AC-CBA79ABA1F32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42424C31-25B8-4146-B5AC-CBA79ABA1F32}.Release|Any CPU.Build.0 = Release|Any CPU
+		{961B79BA-9A3D-47C8-B9FB-9AE92E765AA1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{961B79BA-9A3D-47C8-B9FB-9AE92E765AA1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{961B79BA-9A3D-47C8-B9FB-9AE92E765AA1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{961B79BA-9A3D-47C8-B9FB-9AE92E765AA1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

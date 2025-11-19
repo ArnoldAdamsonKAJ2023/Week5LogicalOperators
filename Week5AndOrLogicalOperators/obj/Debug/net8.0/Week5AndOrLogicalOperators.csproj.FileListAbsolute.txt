@@ -1,0 +1,14 @@
+/Users/arnold/RiderProjects/Week5AndOrLogicalOperators/Week5AndOrLogicalOperators/bin/Debug/net8.0/Week5AndOrLogicalOperators
+/Users/arnold/RiderProjects/Week5AndOrLogicalOperators/Week5AndOrLogicalOperators/bin/Debug/net8.0/Week5AndOrLogicalOperators.deps.json
+/Users/arnold/RiderProjects/Week5AndOrLogicalOperators/Week5AndOrLogicalOperators/bin/Debug/net8.0/Week5AndOrLogicalOperators.runtimeconfig.json
+/Users/arnold/RiderProjects/Week5AndOrLogicalOperators/Week5AndOrLogicalOperators/bin/Debug/net8.0/Week5AndOrLogicalOperators.dll
+/Users/arnold/RiderProjects/Week5AndOrLogicalOperators/Week5AndOrLogicalOperators/bin/Debug/net8.0/Week5AndOrLogicalOperators.pdb
+/Users/arnold/RiderProjects/Week5AndOrLogicalOperators/Week5AndOrLogicalOperators/obj/Debug/net8.0/Week5AndOrLogicalOperators.GeneratedMSBuildEditorConfig.editorconfig
+/Users/arnold/RiderProjects/Week5AndOrLogicalOperators/Week5AndOrLogicalOperators/obj/Debug/net8.0/Week5AndOrLogicalOperators.AssemblyInfoInputs.cache
+/Users/arnold/RiderProjects/Week5AndOrLogicalOperators/Week5AndOrLogicalOperators/obj/Debug/net8.0/Week5AndOrLogicalOperators.AssemblyInfo.cs
+/Users/arnold/RiderProjects/Week5AndOrLogicalOperators/Week5AndOrLogicalOperators/obj/Debug/net8.0/Week5AndOrLogicalOperators.csproj.CoreCompileInputs.cache
+/Users/arnold/RiderProjects/Week5AndOrLogicalOperators/Week5AndOrLogicalOperators/obj/Debug/net8.0/Week5AndOrLogicalOperators.dll
+/Users/arnold/RiderProjects/Week5AndOrLogicalOperators/Week5AndOrLogicalOperators/obj/Debug/net8.0/refint/Week5AndOrLogicalOperators.dll
+/Users/arnold/RiderProjects/Week5AndOrLogicalOperators/Week5AndOrLogicalOperators/obj/Debug/net8.0/Week5AndOrLogicalOperators.pdb
+/Users/arnold/RiderProjects/Week5AndOrLogicalOperators/Week5AndOrLogicalOperators/obj/Debug/net8.0/Week5AndOrLogicalOperators.genruntimeconfig.cache
+/Users/arnold/RiderProjects/Week5AndOrLogicalOperators/Week5AndOrLogicalOperators/obj/Debug/net8.0/ref/Week5AndOrLogicalOperators.dll
